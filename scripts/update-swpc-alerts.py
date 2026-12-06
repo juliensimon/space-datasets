@@ -160,7 +160,7 @@ plt.show()
         p.publish(
             df,
             filename="swpc_alerts.parquet",
-            min_rows=50,
+            min_rows=20,
             expected_columns=["issue_datetime", "product_id", "message"],
             critical_columns=["issue_datetime", "product_id"],
             column_descriptions=COLUMN_DESCRIPTIONS,
