@@ -1,4 +1,9 @@
 {
+  "bepicolombo": {
+    "first_failure": "2026-12-09",
+    "last_retry": "2026-12-09",
+    "retries": 1
+  },
   "exomars-tgo": {
     "first_failure": "2026-10-28",
     "last_retry": "2026-10-29",
@@ -8,6 +13,21 @@
     "first_failure": "2026-11-02",
     "last_retry": "2026-11-03",
     "retries": 2
+  },
+  "juice": {
+    "first_failure": "2026-12-09",
+    "last_retry": "2026-12-09",
+    "retries": 1
+  },
+  "mars-express": {
+    "first_failure": "2026-12-09",
+    "last_retry": "2026-12-09",
+    "retries": 1
+  },
+  "venus-express": {
+    "first_failure": "2026-12-09",
+    "last_retry": "2026-12-09",
+    "retries": 1
   },
   "wds": {
     "first_failure": "2026-11-04",
