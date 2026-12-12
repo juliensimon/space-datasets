@@ -7,20 +7,20 @@ All datasets are loadable in one line (`load_dataset("juliensimon/...")`), requi
 ### Top downloads
 
 <!-- TOP_DOWNLOADS_START -->
-**596,887** downloads (all-time) (+6,353)  ·  **40** likes  ·  **232** datasets  ·  updated 2026-12-11
+**603,340** downloads (all-time) (+6,453)  ·  **40** likes  ·  **232** datasets  ·  updated 2026-12-12
 
 | # | Dataset | Downloads |
 |--:|---------|----------:|
-| 1 | [space-track-tle-history](https://huggingface.co/datasets/juliensimon/space-track-tle-history) | 82,600 (+2,205) |
-| 2 | [wmo-oscar-satellites](https://huggingface.co/datasets/juliensimon/wmo-oscar-satellites) | 34,582 (+1) |
-| 3 | [esa-exomars-tgo-observations](https://huggingface.co/datasets/juliensimon/esa-exomars-tgo-observations) | 21,922 (+24) |
-| 4 | [esa-rosetta-observations](https://huggingface.co/datasets/juliensimon/esa-rosetta-observations) | 21,230 (+4) |
-| 5 | [constellation-census](https://huggingface.co/datasets/juliensimon/constellation-census) | 12,724 (+365) |
-| 6 | [constellation-tle-latest](https://huggingface.co/datasets/juliensimon/constellation-tle-latest) | 12,638 (+131) |
-| 7 | [starlink-tle-latest](https://huggingface.co/datasets/juliensimon/starlink-tle-latest) | 12,402 (+126) |
-| 8 | [gaia-dr3-eclipsing-binaries](https://huggingface.co/datasets/juliensimon/gaia-dr3-eclipsing-binaries) | 11,670 (+9) |
-| 9 | [gaia-dr3-white-dwarfs](https://huggingface.co/datasets/juliensimon/gaia-dr3-white-dwarfs) | 11,584 (+14) |
-| 10 | [jpl-small-body-database](https://huggingface.co/datasets/juliensimon/jpl-small-body-database) | 11,483 (+75) |
+| 1 | [space-track-tle-history](https://huggingface.co/datasets/juliensimon/space-track-tle-history) | 84,659 (+2,059) |
+| 2 | [wmo-oscar-satellites](https://huggingface.co/datasets/juliensimon/wmo-oscar-satellites) | 34,583 (+1) |
+| 3 | [esa-exomars-tgo-observations](https://huggingface.co/datasets/juliensimon/esa-exomars-tgo-observations) | 21,946 (+24) |
+| 4 | [esa-rosetta-observations](https://huggingface.co/datasets/juliensimon/esa-rosetta-observations) | 21,245 (+15) |
+| 5 | [constellation-census](https://huggingface.co/datasets/juliensimon/constellation-census) | 13,085 (+361) |
+| 6 | [constellation-tle-latest](https://huggingface.co/datasets/juliensimon/constellation-tle-latest) | 12,922 (+284) |
+| 7 | [starlink-tle-latest](https://huggingface.co/datasets/juliensimon/starlink-tle-latest) | 12,558 (+156) |
+| 8 | [gaia-dr3-eclipsing-binaries](https://huggingface.co/datasets/juliensimon/gaia-dr3-eclipsing-binaries) | 11,683 (+13) |
+| 9 | [gaia-dr3-white-dwarfs](https://huggingface.co/datasets/juliensimon/gaia-dr3-white-dwarfs) | 11,604 (+20) |
+| 10 | [jpl-small-body-database](https://huggingface.co/datasets/juliensimon/jpl-small-body-database) | 11,577 (+94) |
 <!-- TOP_DOWNLOADS_END -->
 
 <!-- Orbital Mechanics -->
