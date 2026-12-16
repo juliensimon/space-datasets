@@ -24,6 +24,11 @@
     "last_retry": "2026-12-10",
     "retries": 2
   },
+  "omni": {
+    "first_failure": "2026-12-16",
+    "last_retry": "2026-12-16",
+    "retries": 1
+  },
   "venus-express": {
     "first_failure": "2026-12-09",
     "last_retry": "2026-12-10",
