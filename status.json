@@ -1,7 +1,7 @@
 {
   "_rows": {
     "4xmm-dr14": 630347,
-    "ae-index": 51360,
+    "ae-index": 51528,
     "apod": 11268,
     "artemis-ii": 1284,
     "ast-spacemobile": 242,
@@ -149,7 +149,7 @@
     "yarkovsky-nea": 247
   },
   "4xmm-dr14": "2026-04-05",
-  "ae-index": "2026-12-15",
+  "ae-index": "2026-12-16",
   "apod": "2026-12-16",
   "artemis-ii": "2026-12-16",
   "ast-spacemobile": "2026-12-16",
