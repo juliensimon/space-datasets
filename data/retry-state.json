@@ -1,8 +1,8 @@
 {
   "black-holes": {
     "first_failure": "2026-12-24",
-    "last_retry": "2026-12-24",
-    "retries": 1
+    "last_retry": "2026-12-25",
+    "retries": 2
   },
   "exomars-tgo": {
     "first_failure": "2026-10-28",
@@ -16,8 +16,8 @@
   },
   "quasars": {
     "first_failure": "2026-12-24",
-    "last_retry": "2026-12-24",
-    "retries": 1
+    "last_retry": "2026-12-25",
+    "retries": 2
   },
   "wds": {
     "first_failure": "2026-11-04",
