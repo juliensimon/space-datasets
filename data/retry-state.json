@@ -19,6 +19,11 @@
     "last_retry": "2026-12-25",
     "retries": 2
   },
+  "ucs": {
+    "first_failure": "2026-12-31",
+    "last_retry": "2026-12-31",
+    "retries": 1
+  },
   "wds": {
     "first_failure": "2026-11-04",
     "last_retry": "2026-11-05",
