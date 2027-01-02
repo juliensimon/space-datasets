@@ -1,23 +1,53 @@
 {
+  "astronomers": {
+    "first_failure": "2027-01-02",
+    "last_retry": "2027-01-02",
+    "retries": 1
+  },
   "black-holes": {
     "first_failure": "2026-12-24",
     "last_retry": "2026-12-25",
     "retries": 2
+  },
+  "chime-frb": {
+    "first_failure": "2027-01-02",
+    "last_retry": "2027-01-02",
+    "retries": 1
+  },
+  "cosmic-voids": {
+    "first_failure": "2027-01-02",
+    "last_retry": "2027-01-02",
+    "retries": 1
   },
   "exomars-tgo": {
     "first_failure": "2026-10-28",
     "last_retry": "2026-10-29",
     "retries": 2
   },
+  "gcvs": {
+    "first_failure": "2027-01-02",
+    "last_retry": "2027-01-02",
+    "retries": 1
+  },
   "hii-regions": {
     "first_failure": "2026-11-02",
     "last_retry": "2026-11-03",
     "retries": 2
   },
+  "messier": {
+    "first_failure": "2027-01-02",
+    "last_retry": "2027-01-02",
+    "retries": 1
+  },
   "quasars": {
     "first_failure": "2026-12-24",
     "last_retry": "2026-12-25",
     "retries": 2
+  },
+  "substorm-onsets": {
+    "first_failure": "2027-01-02",
+    "last_retry": "2027-01-02",
+    "retries": 1
   },
   "ucs": {
     "first_failure": "2026-12-31",
